@@ -124,6 +124,7 @@ const PROJECT_IMAGES = {
   portfolio: { src: "/portfolio.webp", width: 1200, height: 6494 },
   hadiStore: { src: "/hadi-store.webp", width: 1280, height: 3089 },
   kafeyar: { src: "/kafeyar.webp", width: 1200, height: 7585 },
+  armanDental: { src: "/arman-dental.webp", width: 1200, height: 7920 },
 } satisfies Record<string, ProjectImage>;
 
 export const siteLinks = {
@@ -184,7 +185,7 @@ export const site: Record<Lang, SiteContent> = {
       ],
       stats: [
         { value: "۳+", label: "سال تجربه" },
-        { value: "۵", label: "پروژهٔ متن‌باز" },
+        { value: "۶", label: "پروژهٔ متن‌باز" },
         { value: "۱۲", label: "تکنولوژی" },
         { value: "۹۰٪", label: "تمرکز روی فرانت‌اند" },
       ],
@@ -257,6 +258,19 @@ export const site: Record<Lang, SiteContent> = {
       caseLabel: "مطالعهٔ بیشتر",
       demoLabel: "دمو",
       items: [
+        {
+          title: "وب‌سایت کلینیک دندانپزشکی آرمان",
+          blurb: "دموی کامل یک کلینیک دندانپزشکی با هیروی تصویری، ردیف شش خدمت، گالری قبل/بعد و نوبت‌دهی سه‌مرحله‌ای با ذخیره در مرورگر؛ طراحی گرم کرم/سبز/طلایی، RTL و بهینه برای موبایل.",
+          tags: ["Next.js", "TypeScript", "Tailwind", "RTL"],
+          year: "۱۴۰۵",
+          period: "آذر ۱۴۰۵",
+          href: "https://github.com/hadinmt85/arman-dental",
+          image: PROJECT_IMAGES.armanDental,
+          slug: "arman-dental",
+          demo: "https://arman-dental-six.vercel.app",
+          gradient: "linear-gradient(135deg, #173026 0%, #356047 55%, #c9a45a 100%)",
+          accent: "#f3e7c8",
+        },
         {
           title: "فروشگاه Hadi Digital",
           blurb: "فروشگاه اینترنتی کالای دیجیتال با Next.js و Postgres/Neon؛ ثبت‌نام و ورود، سبد خرید متصل به حساب، علاقه‌مندی‌ها، تسویه و پیگیری سفارش با رابط راست‌به‌چپ واکنش‌گرا.",
@@ -397,7 +411,7 @@ export const site: Record<Lang, SiteContent> = {
       ],
       stats: [
         { value: "3+", label: "Years of experience" },
-        { value: "5", label: "Open-source projects" },
+        { value: "6", label: "Open-source projects" },
         { value: "12", label: "Technologies" },
         { value: "90%", label: "Front-end focus" },
       ],
@@ -470,6 +484,19 @@ export const site: Record<Lang, SiteContent> = {
       caseLabel: "Read case study",
       demoLabel: "Demo",
       items: [
+        {
+          title: "Arman Dental Clinic",
+          blurb: "A complete dental-clinic demo with an editorial hero, a six-service row, before/after gallery and a three-step booking flow stored in the browser — warm cream/green/gold design, RTL-first and mobile-optimised.",
+          tags: ["Next.js", "TypeScript", "Tailwind", "RTL"],
+          year: "2026",
+          period: "Nov 2026",
+          href: "https://github.com/hadinmt85/arman-dental",
+          image: PROJECT_IMAGES.armanDental,
+          slug: "arman-dental",
+          demo: "https://arman-dental-six.vercel.app",
+          gradient: "linear-gradient(135deg, #173026 0%, #356047 55%, #c9a45a 100%)",
+          accent: "#f3e7c8",
+        },
         {
           title: "Hadi Digital",
           blurb: "A digital-gadget storefront built with Next.js and Postgres/Neon: accounts and sign-in, a login-aware cart, wishlist, checkout and order tracking, all in a responsive RTL-first interface.",

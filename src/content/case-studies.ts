@@ -15,6 +15,38 @@ export type CaseStudyCopy = {
 
 export const caseStudies: Record<Lang, Record<string, CaseStudyCopy>> = {
   fa: {
+    "arman-dental": {
+      role: "طراحی رابط و توسعهٔ فرانت‌اند",
+      timeline: "آذر ۱۴۰۵ — پروژهٔ شخصی",
+      summary:
+        "دموی کامل وب‌سایت یک کلینیک دندانپزشکی با هویت گرم کرم/سبز/طلایی؛ از هیروی تصویری و کارت‌های خدمات تا گالری قبل/بعد و نوبت‌دهی سه‌مرحله‌ای.",
+      sections: [
+        {
+          title: "مسئله",
+          body: "بسیاری از سایت‌های دندانپزشکی یا شلوغ‌اند یا فقط یک لندینگ ساده با فرم تماس دارند. هدف ساخت تجربه‌ای کامل بود که هم اعتماد بسازد و هم مسیر رزرو نوبت را واقعاً تا انتها کار کند.",
+        },
+        {
+          title: "رویکرد",
+          body: "هیرو با عکس واقعی و کارت‌های شناور شروع می‌شود و بعد به ترتیب اعتماد، خدمات، نتیجه و تیم می‌آید. هر بخش یک کار مشخص دارد و از شماره‌گذاری و ornament طلایی برای ریتم استفاده شده است.",
+          bullets: [
+            "هیروی تصویری با کارت امتیاز و نوار اعتماد سه‌ستونه",
+            "شش کارت خدمات با تصویر اختصاصی هر درمان",
+            "اسلایدر قبل/بعد با پشتیبانی ماوس، لمس و کیبورد",
+            "نوبت‌دهی سه‌مرحله‌ای با تقویم شمسی، ساعت آزاد، کد پیگیری و امکان لغو",
+            "ذخیرهٔ نوبت در localStorage و اعتبارسنجی کامل فرم‌ها",
+            "پالت کرم/سبز/طلایی، فونت استعداد و چیدمان کامل RTL",
+          ],
+        },
+        {
+          title: "چالش‌ها",
+          body: "بزرگ‌ترین چالش، ریسپانسیو بودن فرم نوبت بود: نوار انتخاب روز عرض ذاتی زیادی داشت و در موبایل صفحه را افقی می‌کشید. با min-w-0 روی ستون‌های Grid و minmax(0,1fr) حل شد و فرم در عرض‌های ۳۲۰، ۳۶۰ و ۳۹۰ تست شد.",
+        },
+        {
+          title: "نتیجه",
+          body: "خروجی، دمویی سریع و یکدست است که در Lighthouse هر سه بخش دسترس‌پذیری، بهترین‌روش‌ها و سئو نمرهٔ ۱۰۰ می‌گیرد و همهٔ مسیرهای اصلی از خدمات تا رزرو و تماس در آن کار می‌کند.",
+        },
+      ],
+    },
     kafeyar: {
       role: "طراحی رابط و توسعهٔ فرانت‌اند",
       timeline: "آبان ۱۴۰۵ — ۱ هفته",
@@ -173,6 +205,38 @@ export const caseStudies: Record<Lang, Record<string, CaseStudyCopy>> = {
     },
   },
   en: {
+    "arman-dental": {
+      role: "UI design & front-end development",
+      timeline: "Nov 2026 — personal project",
+      summary:
+        "A complete dental-clinic website demo with a warm cream/green/gold identity: editorial hero, service cards, before/after gallery and a three-step booking flow.",
+      sections: [
+        {
+          title: "Problem",
+          body: "Most dental sites are either overloaded or a simple landing page with a contact form. The goal was a full experience that builds trust and makes the booking journey actually work end to end.",
+        },
+        {
+          title: "Approach",
+          body: "The page opens with a real-photo hero and floating cards, then moves through trust, services, results and the team. Each section has one job, with numbered eyebrows and a gold ornament for rhythm.",
+          bullets: [
+            "Editorial hero with a rating card and a three-column trust bar",
+            "Six service cards with a dedicated treatment photo each",
+            "Before/after slider with mouse, touch and keyboard support",
+            "Three-step booking with a Persian calendar, free slots, tracking code and cancellation",
+            "Appointments persisted in localStorage with full form validation",
+            "Cream/green/gold palette, Estedad typeface and a fully RTL layout",
+          ],
+        },
+        {
+          title: "Challenges",
+          body: "The hardest part was the booking flow on mobile: the day picker had a large intrinsic width and stretched the page horizontally. Fixed with min-w-0 on grid children and minmax(0,1fr), then verified at 320, 360 and 390 px.",
+        },
+        {
+          title: "Outcome",
+          body: "A fast, consistent demo that scores 100 in Lighthouse accessibility, best practices and SEO, with every main route working from services to booking and contact.",
+        },
+      ],
+    },
     kafeyar: {
       role: "UI design & front-end development",
       timeline: "Nov 2026 — 1 week",
