@@ -124,7 +124,7 @@ const PROJECT_IMAGES = {
   portfolio: { src: "/portfolio.webp", width: 1200, height: 6494 },
   hadiStore: { src: "/hadi-store.webp", width: 1280, height: 3089 },
   kafeyar: { src: "/kafeyar.webp", width: 1200, height: 7585 },
-  armanDental: { src: "/arman-dental.webp", width: 1200, height: 7920 },
+  armanDental: { src: "/arman-dental.webp", width: 1200, height: 3338 },
 } satisfies Record<string, ProjectImage>;
 
 export const siteLinks = {
