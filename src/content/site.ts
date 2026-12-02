@@ -14,6 +14,7 @@ export type Project = {
   period: string;
   href: string;
   demo?: string;
+  hideCode?: boolean;
   image: ProjectImage;
   gradient: string;
   accent: string;
@@ -125,6 +126,7 @@ const PROJECT_IMAGES = {
   hadiStore: { src: "/hadi-store.webp", width: 1280, height: 3089 },
   kafeyar: { src: "/kafeyar.webp", width: 1200, height: 7585 },
   armanDental: { src: "/arman-dental-desktop.webp", width: 1200, height: 3338 },
+  lumina: { src: "/lumina.webp", width: 1200, height: 5655 },
 } satisfies Record<string, ProjectImage>;
 
 export const siteLinks = {
@@ -258,6 +260,20 @@ export const site: Record<Lang, SiteContent> = {
       caseLabel: "مطالعهٔ بیشتر",
       demoLabel: "دمو",
       items: [
+        {
+          title: "فروشگاه لومینا",
+          blurb: "فروشگاه اینترنتی لوازم آرایشی و بهداشتی با رابط RTL و پالت رز/کرم؛ گالری محصول با شش تصویر، فیلترهای گروه‌بندی‌شده، انتخاب رنگ، سبد خرید ماندگار، تسویه‌حساب، حالت روشن/تیره و پس‌زمینهٔ گلبرگ‌های متحرک.",
+          tags: ["Next.js", "TypeScript", "Tailwind", "RTL"],
+          year: "۱۴۰۵",
+          period: "آذر ۱۴۰۵",
+          href: "https://github.com/hadinmt85/lumina-shop",
+          image: PROJECT_IMAGES.lumina,
+          slug: "lumina-shop",
+          demo: "https://lumina-shop-phi.vercel.app",
+          hideCode: true,
+          gradient: "linear-gradient(135deg, #1b1110 0%, #6d2b34 52%, #e8b4a2 100%)",
+          accent: "#f7d6cf",
+        },
         {
           title: "وب‌سایت کلینیک دندانپزشکی آرمان",
           blurb: "دموی کامل یک کلینیک دندانپزشکی با هیروی تصویری، ردیف شش خدمت، گالری قبل/بعد و نوبت‌دهی سه‌مرحله‌ای با ذخیره در مرورگر؛ طراحی گرم کرم/سبز/طلایی، RTL و بهینه برای موبایل.",
@@ -484,6 +500,20 @@ export const site: Record<Lang, SiteContent> = {
       caseLabel: "Read case study",
       demoLabel: "Demo",
       items: [
+        {
+          title: "Lumina Beauty Store",
+          blurb: "A Persian RTL beauty store with a rose/cream identity: six-image product galleries, grouped category filters, shade selection, a persistent cart, checkout, light/dark themes and a floating-petals background.",
+          tags: ["Next.js", "TypeScript", "Tailwind", "RTL"],
+          year: "2026",
+          period: "Dec 2026",
+          href: "https://github.com/hadinmt85/lumina-shop",
+          image: PROJECT_IMAGES.lumina,
+          slug: "lumina-shop",
+          demo: "https://lumina-shop-phi.vercel.app",
+          hideCode: true,
+          gradient: "linear-gradient(135deg, #1b1110 0%, #6d2b34 52%, #e8b4a2 100%)",
+          accent: "#f7d6cf",
+        },
         {
           title: "Arman Dental Clinic",
           blurb: "A complete dental-clinic demo with an editorial hero, a six-service row, before/after gallery and a three-step booking flow stored in the browser — warm cream/green/gold design, RTL-first and mobile-optimised.",

@@ -83,10 +83,12 @@ export function ProjectCaseStudy({ slug }: { slug: string }) {
               <ArrowUpRight className="h-4 w-4" />
             </a>
           ) : null}
-          <a href={project.href} target="_blank" rel="noreferrer" className="btn btn-ghost">
-            <Github className="h-4 w-4" />
-            {labels.code}
-          </a>
+          {!project.hideCode ? (
+            <a href={project.href} target="_blank" rel="noreferrer" className="btn btn-ghost">
+              <Github className="h-4 w-4" />
+              {labels.code}
+            </a>
+          ) : null}
         </div>
 
         <div className="mt-10 overflow-hidden rounded-3xl border border-line bg-surface">

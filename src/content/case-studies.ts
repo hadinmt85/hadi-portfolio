@@ -15,6 +15,44 @@ export type CaseStudyCopy = {
 
 export const caseStudies: Record<Lang, Record<string, CaseStudyCopy>> = {
   fa: {
+    "lumina-shop": {
+      role: "طراحی رابط و توسعهٔ فرانت‌اند",
+      timeline: "آذر ۱۴۰۵ — پروژهٔ شخصی",
+      summary:
+        "لومینا یک فروشگاه کامل لوازم آرایشی و بهداشتی است که با تمرکز بر جزئیات تجربهٔ خرید فارسی طراحی شده؛ از گالری محصول و انتخاب رنگ تا سبد خرید، تسویه‌حساب و پیگیری سفارش.",
+      sections: [
+        {
+          title: "مسئله",
+          body: "فروشگاه‌های آرایشی معمولاً بین زیبایی بصری و مسیر خرید گیر می‌کنند. هدف ساخت فروشگاهی بود که هم حس لوکس داشته باشد و هم کاربر بدون سردرگمی به محصول، رنگ و پرداخت برسد.",
+        },
+        {
+          title: "رویکرد",
+          body: "صفحهٔ محصول بر اساس ساختار فروشگاه‌های حرفه‌ای بازطراحی شد: گالری در یک ستون، اطلاعات و کارت قیمت در ستون دیگر و یک نوار خرید چسبان برای موبایل. فیلترها هم به‌جای لیست تخت، گروه‌بندی شدند تا سلسله‌مراتب دسته‌ها مشخص باشد.",
+          bullets: [
+            "گالری شش‌تصویری با شمارندهٔ تصویر و بندانگشتی‌ها",
+            "انتخاب رنگ با نمایش رنگ‌های ناموجود و تغییر دکمه به «افزودن به سبد خرید»",
+            "فیلترهای دسته‌بندی گروه‌بندی‌شده با عنوان‌های پررنگ و شمارش محصولات",
+            "نوار خرید چسبان در موبایل و دسترسی سریع به قیمت",
+            "پالت رز/کرم/مشکی، فونت وزیرمتن و چیدمان کامل RTL",
+            "پس‌زمینهٔ گلبرگ‌های شناور با احترام به prefers-reduced-motion",
+          ],
+        },
+        {
+          title: "چالش فنی",
+          body: "پیاده‌سازی اسکرول افقی RTL، هدر چسبان، انتخاب رنگ‌های ناموجود و هماهنگی تصاویر در حالت شب از چالش‌های اصلی بود. برای کاروسل به‌جای فرض جهت اسکرول، موقعیت واقعی کارت‌ها اندازه‌گیری می‌شود تا در مرورگرهای مختلف یکسان کار کند.",
+          bullets: [
+            "حل جهت اسکرول RTL با اندازه‌گیری موقعیت کارت‌ها",
+            "مدیریت سبد خرید و علاقه‌مندی‌ها با localStorage و همگام‌سازی بین صفحات",
+            "حذف بزرگ‌نمایی تصویر برای حفظ سادگی گالری",
+            "بهینه‌سازی لایه‌های تزئینی فقط با CSS و بدون کتابخانهٔ اضافه",
+          ],
+        },
+        {
+          title: "نتیجه",
+          body: "فروشگاه روی Vercel منتشر شده و مسیرهای خرید، ورود، پیگیری سفارش و صفحات محتوایی به‌صورت سریع و استاتیک کار می‌کنند.",
+        },
+      ],
+    },
     "arman-dental": {
       role: "طراحی رابط و توسعهٔ فرانت‌اند",
       timeline: "آذر ۱۴۰۵ — پروژهٔ شخصی",
@@ -205,6 +243,44 @@ export const caseStudies: Record<Lang, Record<string, CaseStudyCopy>> = {
     },
   },
   en: {
+    "lumina-shop": {
+      role: "UI design & front-end development",
+      timeline: "Dec 2026 — personal project",
+      summary:
+        "Lumina is a complete Persian beauty storefront built around the details of the shopping experience: product galleries, shade selection, cart, checkout and order tracking.",
+      sections: [
+        {
+          title: "Problem",
+          body: "Beauty stores often get caught between visual polish and a clear buying path. The goal was a store that feels premium while letting people reach a product, a shade and checkout without confusion.",
+        },
+        {
+          title: "Approach",
+          body: "The product page was rebuilt around the patterns of a professional store: gallery in one column, information and price card in the other, and a sticky buy bar on mobile. Category filters became grouped lists so the hierarchy is obvious.",
+          bullets: [
+            "Six-image gallery with a counter and thumbnails",
+            "Shade selection with sold-out states and a CTA that switches to Add to cart",
+            "Grouped category filters with bold headers and product counts",
+            "A sticky mobile buy bar with quick access to the price",
+            "Rose/cream/ink palette, Vazirmatn typeface and a fully RTL layout",
+            "A floating-petals background that respects prefers-reduced-motion",
+          ],
+        },
+        {
+          title: "Engineering",
+          body: "RTL horizontal scrolling, the sticky header, sold-out shade handling and keeping product imagery consistent in dark mode were the main challenges. The carousel measures real card positions instead of assuming a scroll direction, so it behaves the same across browsers.",
+          bullets: [
+            "RTL scroll direction solved by measuring card positions",
+            "Cart and wishlist persisted in localStorage and synced across pages",
+            "Image zoom removed to keep the gallery simple",
+            "Decorative layers built with CSS only, no extra library",
+          ],
+        },
+        {
+          title: "Outcome",
+          body: "The store is live on Vercel, with shopping, sign-in, order tracking and content pages all working quickly as a static front end.",
+        },
+      ],
+    },
     "arman-dental": {
       role: "UI design & front-end development",
       timeline: "Nov 2026 — personal project",

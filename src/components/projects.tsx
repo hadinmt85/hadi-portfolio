@@ -126,16 +126,18 @@ export function Projects() {
                           {projects.demoLabel}
                         </a>
                       ) : null}
-                      <a
-                        href={project.href}
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label="GitHub"
-                        title="GitHub"
-                        className="grid h-8 w-8 place-items-center rounded-full border border-line bg-surface2 text-muted transition-colors hover:border-accent/40 hover:text-accent"
-                      >
-                        <Github className="h-3.5 w-3.5" />
-                      </a>
+                      {!project.hideCode ? (
+                        <a
+                          href={project.href}
+                          target="_blank"
+                          rel="noreferrer"
+                          aria-label="GitHub"
+                          title="GitHub"
+                          className="grid h-8 w-8 place-items-center rounded-full border border-line bg-surface2 text-muted transition-colors hover:border-accent/40 hover:text-accent"
+                        >
+                          <Github className="h-3.5 w-3.5" />
+                        </a>
+                      ) : null}
                     </div>
                   </div>
                 </div>
