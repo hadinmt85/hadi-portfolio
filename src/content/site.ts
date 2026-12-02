@@ -126,7 +126,7 @@ const PROJECT_IMAGES = {
   hadiStore: { src: "/hadi-store.webp", width: 1280, height: 3089 },
   kafeyar: { src: "/kafeyar.webp", width: 1200, height: 7585 },
   armanDental: { src: "/arman-dental-desktop.webp", width: 1200, height: 3338 },
-  lumina: { src: "/lumina.webp", width: 1200, height: 5655 },
+  lumina: { src: "/lumina.webp", width: 1440, height: 900 },
 } satisfies Record<string, ProjectImage>;
 
 export const siteLinks = {
