@@ -187,7 +187,7 @@ export const site: Record<Lang, SiteContent> = {
       ],
       stats: [
         { value: "۳+", label: "سال تجربه" },
-        { value: "۶", label: "پروژهٔ متن‌باز" },
+        { value: "۷", label: "پروژهٔ متن‌باز" },
         { value: "۱۲", label: "تکنولوژی" },
         { value: "۹۰٪", label: "تمرکز روی فرانت‌اند" },
       ],
@@ -427,7 +427,7 @@ export const site: Record<Lang, SiteContent> = {
       ],
       stats: [
         { value: "3+", label: "Years of experience" },
-        { value: "6", label: "Open-source projects" },
+        { value: "7", label: "Open-source projects" },
         { value: "12", label: "Technologies" },
         { value: "90%", label: "Front-end focus" },
       ],
