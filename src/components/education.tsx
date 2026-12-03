@@ -7,7 +7,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { ArrowUpRight, Download, Github } from "@/components/icons";
 import type { Project } from "@/content/site";
 
-const PROJECT_ORDER = ["lumina-shop", "kafeyar", "hadi-store", "product-store", "license-market"];
+const PROJECT_ORDER = ["lumina-shop", "kafeyar", "hadi-store", "license-market"];
 
 function CapIcon({ className = "" }: { className?: string }) {
   return (
