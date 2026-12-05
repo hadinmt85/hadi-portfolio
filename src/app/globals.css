@@ -276,12 +276,214 @@ body {
   transition: background-color 0.35s ease;
 }
 
-/* Anti-aliased rings, drawn as SVG so the curves never look pixelated. */.site-rings {
+/* Solar system scene (replaces the old concentric rings). */
+.solar-system {
   position: absolute;
   inset: 0;
-  width: 100%;
-  height: 100%;
+  overflow: hidden;
   pointer-events: none;
+  opacity: 0.55;
+}
+
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .solar-system {
+      opacity: 1;
+      animation: solar-fade linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0 900px;
+    }
+  }
+}
+
+@keyframes solar-fade {
+  to {
+    opacity: 0.18;
+  }
+}
+
+.solar-stars {
+  position: absolute;
+  inset: -10%;
+  background-image:
+    radial-gradient(var(--c-accent) 1px, transparent 1.4px),
+    radial-gradient(var(--c-accent-2) 0.8px, transparent 1.2px);
+  background-size: 160px 160px, 230px 230px;
+  background-position: 0 0, 70px 40px;
+  opacity: 0.42;
+  animation: solar-twinkle 8s ease-in-out infinite alternate;
+}
+
+.solar {
+  position: absolute;
+  top: 36%;
+  left: 52%;
+  width: min(74vw, 920px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  opacity: 0.82;
+}
+
+.solar-sun {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle at 38% 35%, #fff7d6, #fbbf24 45%, #f97316 72%, transparent 74%);
+  box-shadow:
+    0 0 52px 16px rgba(251, 191, 36, 0.34),
+    0 0 150px 70px rgba(249, 115, 22, 0.11);
+  animation: solar-sun 6s ease-in-out infinite alternate;
+}
+
+.solar-orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 1px solid color-mix(in srgb, var(--c-accent) 28%, transparent);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: solar-orbit linear infinite;
+}
+
+.solar-orbit-1 {
+  width: 22%;
+  height: 22%;
+  animation-duration: 18s;
+}
+
+.solar-orbit-2 {
+  width: 34%;
+  height: 34%;
+  animation-duration: 28s;
+  animation-direction: reverse;
+}
+
+.solar-orbit-3 {
+  width: 48%;
+  height: 48%;
+  animation-duration: 40s;
+}
+
+.solar-orbit-4 {
+  width: 64%;
+  height: 64%;
+  animation-duration: 56s;
+  animation-direction: reverse;
+}
+
+.solar-orbit-5 {
+  width: 82%;
+  height: 82%;
+  animation-duration: 76s;
+}
+
+.solar-planet {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: block;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--c-accent);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--c-accent) 70%, transparent);
+}
+
+.solar-planet-1 {
+  width: 6px;
+  height: 6px;
+}
+
+.solar-planet-2 {
+  width: 9px;
+  height: 9px;
+  background: var(--c-accent-2);
+  box-shadow: 0 0 14px color-mix(in srgb, var(--c-accent-2) 70%, transparent);
+}
+
+.solar-planet-3 {
+  width: 5px;
+  height: 5px;
+  background: #a3e635;
+}
+
+.solar-planet-4 {
+  width: 8px;
+  height: 8px;
+  background: var(--c-accent-2);
+}
+
+.solar-planet-4::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 17px;
+  height: 6px;
+  border: 1px solid color-mix(in srgb, var(--c-accent-2) 60%, transparent);
+  border-radius: 50%;
+  transform: translate(-50%, -50%) rotate(-24deg);
+}
+
+.solar-planet-5 {
+  width: 4px;
+  height: 4px;
+  background: #fbbf24;
+}
+
+@keyframes solar-orbit {
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes solar-sun {
+  from {
+    opacity: 0.78;
+    scale: 0.96;
+  }
+  to {
+    opacity: 1;
+    scale: 1.06;
+  }
+}
+
+@keyframes solar-twinkle {
+  from {
+    opacity: 0.3;
+  }
+  to {
+    opacity: 0.58;
+  }
+}
+
+/* On the light theme, keep the scene as a quiet texture instead of a starry sky. */
+html[data-theme="light"] .solar-stars {
+  opacity: 0.16;
+}
+
+html[data-theme="light"] .solar-orbit {
+  border-color: color-mix(in srgb, var(--c-accent) 18%, transparent);
+}
+
+html[data-theme="light"] .solar {
+  opacity: 0.7;
+}
+
+@media (max-width: 767px) {
+  .solar {
+    top: 32%;
+    width: min(110vw, 520px);
+    opacity: 0.65;
+  }
+
+  .solar-sun {
+    width: 42px;
+    height: 42px;
+  }
 }
 
 /* Full-bleed sticky header: glued to the top, left and right edges. */
@@ -335,7 +537,7 @@ html[data-theme="light"] .site-header[data-scrolled="true"] {
     0 1px 0 rgba(255, 255, 255, 0.7) inset;
 }
 
-/* Soft vignette so the rings fade into the page edges. */
+/* Soft vignette so the scene fades into the page edges. */
 .site-bg::after {
   content: "";
   position: absolute;
@@ -605,5 +807,29 @@ html[dir="rtl"] .marquee-track {
   .card-hover:hover,
   .btn:hover {
     transform: none;
+  }
+  .solar-system {
+    animation: none;
+    opacity: 0.55;
+  }
+  .solar-stars,
+  .solar-sun,
+  .solar-orbit {
+    animation: none;
+  }
+  .solar-orbit-1 {
+    transform: translate(-50%, -50%) rotate(28deg);
+  }
+  .solar-orbit-2 {
+    transform: translate(-50%, -50%) rotate(146deg);
+  }
+  .solar-orbit-3 {
+    transform: translate(-50%, -50%) rotate(252deg);
+  }
+  .solar-orbit-4 {
+    transform: translate(-50%, -50%) rotate(72deg);
+  }
+  .solar-orbit-5 {
+    transform: translate(-50%, -50%) rotate(204deg);
   }
 }

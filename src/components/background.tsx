@@ -1,18 +1,17 @@
 export function Background() {
   return (
     <div aria-hidden className="site-bg">
-      <svg
-        className="site-rings"
-        viewBox="0 0 1200 800"
-        preserveAspectRatio="xMidYMax slice"
-        aria-hidden="true"
-      >
-        <g fill="none" stroke="var(--c-ring)" strokeWidth="1">
-          {Array.from({ length: 20 }, (_, index) => (
-            <circle key={index} cx="600" cy="944" r={56 * (index + 1)} vectorEffect="non-scaling-stroke" />
+      <div className="solar-system" aria-hidden="true">
+        <div className="solar-stars" />
+        <div className="solar">
+          <div className="solar-sun" />
+          {Array.from({ length: 5 }, (_, index) => (
+            <div key={index} className={`solar-orbit solar-orbit-${index + 1}`}>
+              <span className={`solar-planet solar-planet-${index + 1}`} />
+            </div>
           ))}
-        </g>
-      </svg>
+        </div>
+      </div>
     </div>
   );
 }
