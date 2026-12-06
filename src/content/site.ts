@@ -121,7 +121,7 @@ const PHONE = "0992 343 5142";
 const PROJECT_IMAGES = {
   store: { src: "/store.webp", width: 1200, height: 1602 },
   lisens: { src: "/lisens.webp", width: 1200, height: 5643 },
-  portfolio: { src: "/portfolio.webp", width: 1200, height: 7089 },
+  portfolio: { src: "/portfolio.webp", width: 1200, height: 7011 },
   hadiStore: { src: "/hadi-store.webp", width: 1280, height: 3089 },
   kafeyar: { src: "/kafeyar.webp", width: 1200, height: 7585 },
   armanDental: { src: "/arman-dental-desktop.webp", width: 1200, height: 3338 },
