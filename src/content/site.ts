@@ -152,7 +152,7 @@ export const site: Record<Lang, SiteContent> = {
       { id: "journey", label: "تحصیلات" },
       { id: "skills", label: "مهارت‌ها" },
       { id: "projects", label: "نمونه‌کارها" },
-      { id: "contact", label: "تماس" },
+      { id: "contact", label: "ارتباط با من" },
     ],
     languages: { fa: "فارسی", en: "English", switchLabel: "تغییر زبان" },
     hero: {
