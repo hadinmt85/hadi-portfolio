@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useLanguage } from "@/components/language-provider";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
-import { ArrowUpRight, Check, Github, Instagram, Mail, MapPin, Phone, Telegram } from "@/components/icons";
+import { ArrowUpRight, Check, Github, Instagram, Mail, MapPin, Telegram } from "@/components/icons";
 import { siteLinks } from "@/content/site";
 import type { Social } from "@/content/site";
 
@@ -39,42 +39,6 @@ async function copyText(text: string) {
       return false;
     }
   }
-}
-
-function PhoneRow({ phone, showLabel }: { phone: string; showLabel: string }) {
-  const [visible, setVisible] = useState(false);
-  const digits = phone.replace(/\D/g, "");
-  const masked = `${digits.slice(0, 4)} ••• ${digits.slice(-4)}`;
-
-  return (
-    <div className="flex items-center gap-3 rounded-2xl border border-line bg-surface p-3 transition-colors hover:border-accent/30 hover:bg-accent/[0.05]">
-      <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-accent/20 bg-accent/10 text-accent">
-        <Phone className="h-[18px] w-[18px]" />
-      </span>
-      <span className="min-w-0">
-        {visible ? (
-          <a
-            href={`tel:${digits}`}
-            dir="ltr"
-            className="block truncate text-[13.5px] text-ink/90 transition-colors hover:text-accent"
-          >
-            {phone}
-          </a>
-        ) : (
-          <button
-            type="button"
-            onClick={() => setVisible(true)}
-            className="group flex items-center gap-2 text-[13.5px] text-muted transition-colors hover:text-accent"
-          >
-            <span dir="ltr" className="tabular-nums">
-              {masked}
-            </span>
-            <span className="text-[11px] text-accent/80 underline-offset-2 group-hover:underline">{showLabel}</span>
-          </button>
-        )}
-      </span>
-    </div>
-  );
 }
 
 function EmailRow({
@@ -221,7 +185,6 @@ export function Contact() {
                       copiedLabel={contact.form.copied}
                       gmailLabel={contact.form.gmail}
                     />
-                    <PhoneRow phone={contact.phone} showLabel={contact.showPhone} />
                     <div className="flex items-center gap-3 rounded-2xl border border-line bg-surface p-3">
                       <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-accent/20 bg-accent/10 text-accent">
                         <MapPin className="h-[18px] w-[18px]" />

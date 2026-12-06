@@ -88,7 +88,6 @@ export type SiteContent = {
     desc: string;
     email: string;
     phone: string;
-    showPhone: string;
     location: string;
     form: {
       name: string;
@@ -358,7 +357,6 @@ export const site: Record<Lang, SiteContent> = {
       desc: "برای همکاری، مشاوره یا حتی یک گفت‌وگوی کوتاه دربارهٔ فرانت‌اند پیام بده. معمولاً کمتر از یک روز کاری پاسخ می‌دهم.",
       email: EMAIL,
       phone: PHONE,
-      showPhone: "نمایش شماره",
       location: "اردبیل، ایران",
       form: {
         name: "نام",
@@ -597,7 +595,6 @@ export const site: Record<Lang, SiteContent> = {
       desc: "Drop me a line about a project, a collaboration, or just to talk front-end. I usually reply within one business day.",
       email: EMAIL,
       phone: PHONE,
-      showPhone: "Show number",
       location: "Ardabil, Iran",
       form: {
         name: "Name",
