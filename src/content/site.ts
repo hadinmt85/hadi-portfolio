@@ -162,7 +162,7 @@ export const site: Record<Lang, SiteContent> = {
       role: "توسعه‌دهندهٔ فرانت‌اند",
       lead: "رابط‌های کاربری سریع، در دسترس و زیبا می‌سازم. تمرکزم روی React و Next.js است و به جزئیات تایپوگرافی، انیمیشن‌های نرم و کد تمیز وسواس دارم.",
       primaryCta: "دیدن نمونه‌کارها",
-      secondaryCta: "تماس با من",
+      secondaryCta: "ارتباط با من",
       resume: "دانلود رزومه",
       location: "اردبیل، ایران",
       card: {
