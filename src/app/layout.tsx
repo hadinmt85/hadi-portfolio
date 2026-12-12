@@ -81,7 +81,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var s=localStorage.getItem("hadi-portfolio-theme");var d=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";var t=(s==="light"||s==="dark")?s:d;document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#e7ede8":"#050908");}catch(e){document.documentElement.dataset.theme="dark";}})();`,
+            __html: `(function(){try{var s=localStorage.getItem("hadi-portfolio-theme");var d=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";var t=(s==="light"||s==="dark")?s:d;document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#e8e5dd":"#050908");}catch(e){document.documentElement.dataset.theme="dark";}})();`,
           }}
         />
         <ThemeProvider>
