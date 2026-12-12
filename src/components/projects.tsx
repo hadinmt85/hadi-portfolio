@@ -9,7 +9,7 @@ import { ArrowUpRight, Github, Globe } from "@/components/icons";
 import { siteLinks } from "@/content/site";
 import type { Project } from "@/content/site";
 
-function ProjectShot({ project }: { project: Project }) {
+function ProjectShot({ project, priority }: { project: Project; priority?: boolean }) {
   return (
     <div className="relative">
       <Link
@@ -29,6 +29,7 @@ function ProjectShot({ project }: { project: Project }) {
           sizes="(min-width: 640px) 50vw, 100vw"
           className="h-auto w-full select-none"
           draggable={false}
+          priority={priority}
         />
       </Link>
       <div
@@ -70,7 +71,7 @@ export function Projects() {
           {projects.items.map((project, index) => (
             <Reveal key={project.title} delay={(index % 2) * 100 + Math.floor(index / 2) * 60}>
               <article className="group card-hover flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-surface">
-                <ProjectShot project={project} />
+                <ProjectShot project={project} priority={index === 0} />
 
                 <div className="flex flex-1 flex-col p-6">
                   <div className="flex items-center justify-between">

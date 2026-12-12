@@ -119,6 +119,7 @@ const EMAIL = "namatihadi7@gmail.com";
 const PHONE = "0992 343 5142";
 
 const PROJECT_IMAGES = {
+  artaCode: { src: "/arta-code.webp", width: 1440, height: 7814 },
   store: { src: "/store.webp", width: 1200, height: 1602 },
   lisens: { src: "/lisens.webp", width: 1200, height: 5643 },
   portfolio: { src: "/portfolio.webp", width: 1200, height: 7011 },
@@ -186,7 +187,7 @@ export const site: Record<Lang, SiteContent> = {
       ],
       stats: [
         { value: "۳+", label: "سال تجربه" },
-        { value: "۷", label: "پروژهٔ متن‌باز" },
+        { value: "۸", label: "پروژهٔ متن‌باز" },
         { value: "۱۲", label: "تکنولوژی" },
         { value: "۹۰٪", label: "تمرکز روی فرانت‌اند" },
       ],
@@ -259,6 +260,20 @@ export const site: Record<Lang, SiteContent> = {
       caseLabel: "مطالعهٔ بیشتر",
       demoLabel: "دمو",
       items: [
+        {
+          title: "وب‌سایت آرتا کد",
+          blurb:
+            "سایت رسمی تیم هفت‌نفرهٔ آرتا کد در اردبیل؛ طراحی تیره و اختصاصی با پورتفولیوی فیلترشونده، پیش‌نمایش زندهٔ پروژه‌ها، صفحهٔ اختصاصی هر عضو، پلن‌های قیمت، سؤالات متداول و فرم تماس — ساخته‌شده با Next.js و TypeScript.",
+          tags: ["Next.js", "TypeScript", "CSS", "Canvas"],
+          year: "۱۴۰۵",
+          period: "آذر ۱۴۰۵",
+          href: "https://github.com/hadinmt85/arta-code",
+          image: PROJECT_IMAGES.artaCode,
+          slug: "arta-code",
+          demo: "https://arta-code.vercel.app",
+          gradient: "linear-gradient(135deg, #050c20 0%, #12306b 55%, #3ce4ff 100%)",
+          accent: "#a5f3fc",
+        },
         {
           title: "فروشگاه لومینا",
           blurb: "فروشگاه اینترنتی لوازم آرایشی و بهداشتی با رابط RTL و پالت رز/کرم؛ گالری محصول با شش تصویر، فیلترهای گروه‌بندی‌شده، انتخاب رنگ، سبد خرید ماندگار، تسویه‌حساب، حالت روشن/تیره و پس‌زمینهٔ گلبرگ‌های متحرک.",
@@ -424,7 +439,7 @@ export const site: Record<Lang, SiteContent> = {
       ],
       stats: [
         { value: "3+", label: "Years of experience" },
-        { value: "7", label: "Open-source projects" },
+        { value: "8", label: "Open-source projects" },
         { value: "12", label: "Technologies" },
         { value: "90%", label: "Front-end focus" },
       ],
@@ -497,6 +512,20 @@ export const site: Record<Lang, SiteContent> = {
       caseLabel: "Read case study",
       demoLabel: "Demo",
       items: [
+        {
+          title: "Arta Code Studio",
+          blurb:
+            "The official site for the seven-person Arta Code team in Ardabil: a custom dark identity with a filterable portfolio, live project previews, a page per team member, pricing, FAQ and contact flow — built with Next.js and TypeScript.",
+          tags: ["Next.js", "TypeScript", "CSS", "Canvas"],
+          year: "2026",
+          period: "Dec 2026",
+          href: "https://github.com/hadinmt85/arta-code",
+          image: PROJECT_IMAGES.artaCode,
+          slug: "arta-code",
+          demo: "https://arta-code.vercel.app",
+          gradient: "linear-gradient(135deg, #050c20 0%, #12306b 55%, #3ce4ff 100%)",
+          accent: "#a5f3fc",
+        },
         {
           title: "Lumina Beauty Store",
           blurb: "A Persian RTL beauty store with a rose/cream identity: six-image product galleries, grouped category filters, shade selection, a persistent cart, checkout, light/dark themes and a floating-petals background.",

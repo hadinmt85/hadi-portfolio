@@ -241,6 +241,38 @@ export const caseStudies: Record<Lang, Record<string, CaseStudyCopy>> = {
         },
       ],
     },
+    "arta-code": {
+      role: "طراحی رابط و توسعهٔ فرانت‌اند",
+      timeline: "آذر ۱۴۰۵ — پروژهٔ تیمی",
+      summary:
+        "سایت رسمی تیم هفت‌نفرهٔ آرتا کد؛ تجربه‌ای تیره و پرجزئیات با پورتفولیوی تعاملی، پیش‌نمایش زندهٔ پروژه‌ها، صفحهٔ اختصاصی هر عضو و پس‌زمینه‌های DNA که بدون افت عملکرد اجرا می‌شوند.",
+      sections: [
+        {
+          title: "مسئله",
+          body: "تیم آرتا کد به یک سایت معرفی حرفه‌ای نیاز داشت که هم هویت تیمی و نمونه‌کارها را نشان بدهد و هم مسیر دریافت پروژه را ساده کند. قالب آماده نمی‌توانست این حجم از محتوا و شخصیت برند را پوشش بدهد.",
+        },
+        {
+          title: "رویکرد",
+          body: "سایت از صفر با Next.js و TypeScript ساخته شد و تمام محتوا در فایل‌های دادهٔ تایپ‌شده متمرکز است.",
+          bullets: [
+            "هویت تیره و آبی/سیان با تایپوگرافی فارسی و چیدمان کامل RTL",
+            "پورتفولیوی فیلترشونده با قاب مرورگر و پیش‌نمایش زندهٔ اسکرول‌شونده",
+            "صفحهٔ اختصاصی برای هر عضو تیم و پروژه‌های همان عضو",
+            "پلن‌های قیمت، فرایند همکاری، سؤالات متداول و فرم تماس",
+            "پس‌زمینه‌های DNA با Canvas بهینه‌شده و توقف خارج از دید",
+            "فاوآیکون اختصاصی، متادیتا و ساختار کامل TypeScript",
+          ],
+        },
+        {
+          title: "چالش فنی",
+          body: "انیمیشن‌های Canvas در ابتدا روی صفحهٔ تیم سنگین بودند و نرخ فریم را به ۱.۷ می‌رساندند. با محدودکردن ارتفاع Canvas، حذف shadowBlur، کاهش رزولوشن و سقف ۳۰ فریم، نرخ فریم به ۶۰ رسید و ظاهر انیمیشن حفظ شد.",
+        },
+        {
+          title: "نتیجه",
+          body: "سایت روی Vercel منتشر شده و شامل صفحهٔ اصلی، نمونه‌کارهای تعاملی، صفحات اعضای تیم و مسیر تماس است. کد کامل روی گیت‌هاب در دسترس است.",
+        },
+      ],
+    },
   },
   en: {
     "lumina-shop": {
@@ -466,6 +498,38 @@ export const caseStudies: Record<Lang, Record<string, CaseStudyCopy>> = {
         {
           title: "Result",
           body: "A fast, bilingual, back-end-free site that redeploys automatically on every push to GitHub.",
+        },
+      ],
+    },
+    "arta-code": {
+      role: "UI design & front-end development",
+      timeline: "Dec 2026 — team project",
+      summary:
+        "The official site for the seven-person Arta Code team: a rich dark experience with an interactive portfolio, live project previews, a page per team member and DNA backgrounds that stay fast.",
+      sections: [
+        {
+          title: "The problem",
+          body: "Arta Code needed a professional studio site that showed the team identity and selected work while making it easy to start a project. A template could not carry this much content and brand personality.",
+        },
+        {
+          title: "The approach",
+          body: "The site was built from scratch with Next.js and TypeScript, with all content kept in typed data modules.",
+          bullets: [
+            "A dark blue/cyan identity with Persian typography and full RTL layout",
+            "A filterable portfolio with browser frames and live scrolling previews",
+            "A dedicated page for each team member and their projects",
+            "Pricing plans, process, FAQ and a contact flow",
+            "Optimised Canvas DNA backgrounds that pause off-screen",
+            "A custom favicon, metadata and a fully typed TypeScript structure",
+          ],
+        },
+        {
+          title: "Technical challenge",
+          body: "The Canvas animations were initially heavy on the team pages, dropping to 1.7 FPS. Limiting the canvas height, removing shadowBlur, lowering resolution and capping at 30 FPS brought it back to 60 FPS without changing the look.",
+        },
+        {
+          title: "Result",
+          body: "The site is live on Vercel with a homepage, interactive portfolio, team member pages and a contact flow. The full source is available on GitHub.",
         },
       ],
     },
