@@ -16,6 +16,7 @@ export type Project = {
   demo?: string;
   hideCode?: boolean;
   image: ProjectImage;
+  ogImage?: string;
   gradient: string;
   accent: string;
 };
@@ -270,6 +271,7 @@ export const site: Record<Lang, SiteContent> = {
           period: "آذر ۱۴۰۵",
           href: "https://github.com/hadinmt85/elora-gallery",
           image: PROJECT_IMAGES.elora,
+          ogImage: "/elora-gallery-og.jpg",
           slug: "elora-gallery",
           demo: "https://elora-gallery.vercel.app",
           gradient: "linear-gradient(135deg, #2b0612 0%, #710c29 55%, #c98a9e 100%)",
@@ -536,6 +538,7 @@ export const site: Record<Lang, SiteContent> = {
           period: "Dec 2026",
           href: "https://github.com/hadinmt85/elora-gallery",
           image: PROJECT_IMAGES.elora,
+          ogImage: "/elora-gallery-og.jpg",
           slug: "elora-gallery",
           demo: "https://elora-gallery.vercel.app",
           gradient: "linear-gradient(135deg, #2b0612 0%, #710c29 55%, #c98a9e 100%)",

@@ -14,6 +14,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const project = site.fa.projects.items.find((item) => item.slug === slug);
   if (!project) return {};
 
+  const ogImage = project.ogImage ?? "/og.png";
+
   return {
     title: `${project.title} | هادی نعمتی`,
     description: project.blurb,
@@ -25,9 +27,9 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
       type: "article",
       images: [
         {
-          url: project.image.src,
-          width: project.image.width,
-          height: project.image.height,
+          url: ogImage,
+          width: 1200,
+          height: 630,
           alt: project.title,
         },
       ],
@@ -36,7 +38,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
       card: "summary_large_image",
       title: `${project.title} | هادی نعمتی`,
       description: project.blurb,
-      images: [project.image.src],
+      images: [ogImage],
     },
   };
 }
