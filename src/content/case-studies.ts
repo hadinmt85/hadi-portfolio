@@ -15,6 +15,44 @@ export type CaseStudyCopy = {
 
 export const caseStudies: Record<Lang, Record<string, CaseStudyCopy>> = {
   fa: {
+    "elora-gallery": {
+      role: "طراحی رابط و توسعهٔ فرانت‌اند",
+      timeline: "آذر ۱۴۰۵ — پروژهٔ شخصی",
+      summary:
+        "فروشگاه کامل پوشاک زنانه با برند ELORA GALLERY؛ از صفحهٔ اصلی با هیرو، ویترین سه‌بعدی و اسلایدرهای محصول تا ۸۵ صفحهٔ محصول، سبد خرید، حساب کاربری، پیگیری سفارش و مجلهٔ استایل — همه با Next.js و رابط راست‌به‌چپ.",
+      sections: [
+        {
+          title: "مسئله",
+          body: "فروشگاه‌های پوشاک ایرانی معمولاً بین ظاهر جذاب و سرعت‌دادن به خرید گیر می‌کنند: صفحات سنگین، جستجوی ضعیف و مسیرهای ناقص. هدف بازسازی کامل یک فروشگاه زنانه بود که هم هویت بصری اختصاصی داشته باشد و هم همهٔ مسیرهای خرید — از کشف محصول تا ثبت سفارش و پیگیری — واقعاً کار کنند.",
+        },
+        {
+          title: "رویکرد",
+          body: "همهٔ صفحات با Next.js App Router ساخته شدند و داده‌های ۸۵ محصول، ۱۰ دسته و ۲۳ مقاله به‌صورت تایپ‌شده در ماژول‌های محلی نگهداری می‌شوند؛ بخش‌های تعاملی فقط به‌صورت کامپوننت کلاینت جدا شده‌اند.",
+          bullets: [
+            "صفحهٔ اصلی با هیرو اسلایدری، ویترین سه‌بعدی ۳۶۰ درجه، ویترین فیلترشونده و مارکی برندها",
+            "فروشگاه با جستجو، فیلتر دسته/قیمت/تخفیف/موجودی، مرتب‌سازی و صفحه‌بندی",
+            "صفحهٔ محصول با گالری، انتخاب رنگ و تعداد، علاقه‌مندی و محصولات مشابه",
+            "سبد خرید ماندگار با کد تخفیف، تسویه‌حساب نمونه و صفحهٔ پیگیری سفارش",
+            "جستجوی زندهٔ هدر، مجلهٔ استایل با ۲۳ مقاله، صفحات قوانین و حریم خصوصی",
+            "رابط کامل راست‌به‌چپ با فونت وزیرمتن، تصاویر محلی و بهینه‌سازی موبایل",
+          ],
+        },
+        {
+          title: "چالش فنی",
+          body: "بزرگ‌ترین چالش، بازسازی دقیق ظاهر یک قالب پیچیده با CSS اصلی و در همان زمان انتقال آن به کامپوننت‌های React بود؛ از ویترین سه‌بعدی مبتنی بر محاسبهٔ موقعیت کارت‌ها تا اسکرول افقی راست‌به‌چپ و ذخیره‌سازی سبد خرید در localStorage بدون خطای هیدریشن. محدودیت‌های searchParams در Next.js 16 نیز با معماری مناسب حل شد.",
+          bullets: [
+            "بازنویسی ویترین سه‌بعدی با موقعیت‌دهی پویا و چرخش خودکار",
+            "سبد خرید و علاقه‌مندی پایدار با localStorage و همگام‌سازی بین صفحات",
+            "بهینه‌سازی تصاویر محصولات و کاورهای مقالات برای بارگذاری سریع",
+            "سئوی کامل با متادیتای داینامیک، sitemap، robots و JSON-LD محصولات",
+          ],
+        },
+        {
+          title: "نتیجه",
+          body: "فروشگاه روی Vercel منتشر شده و همهٔ مسیرهای اصلی به‌صورت استاتیک یا بهینه رندر می‌شوند. کد کامل روی گیت‌هاب در دسترس است.",
+        },
+      ],
+    },
     "lumina-shop": {
       role: "طراحی رابط و توسعهٔ فرانت‌اند",
       timeline: "آذر ۱۴۰۵ — پروژهٔ شخصی",
@@ -275,6 +313,44 @@ export const caseStudies: Record<Lang, Record<string, CaseStudyCopy>> = {
     },
   },
   en: {
+    "elora-gallery": {
+      role: "UI design & front-end development",
+      timeline: "Dec 2026 — personal project",
+      summary:
+        "A complete women's fashion store built for the ELORA GALLERY brand: a landing page with a hero slider, 360° lookbook stage and product rails, 85 product pages, a persistent cart, accounts, order tracking and a style journal — built with Next.js and RTL-first.",
+      sections: [
+        {
+          title: "The problem",
+          body: "Iranian fashion stores often have to choose between a striking look and a fast path to purchase: heavy pages, weak search and incomplete flows. The goal was a full rebuild that keeps a distinctive visual identity while making every step — from product discovery to checkout and order tracking — actually work.",
+        },
+        {
+          title: "The approach",
+          body: "Every page is built with the Next.js App Router and the data for 85 products, 10 categories and 23 articles lives in typed local modules; only interactive parts are isolated as client components.",
+          bullets: [
+            "A landing page with hero slider, 360° lookbook stage, filterable showcase and brand marquee",
+            "A shop with search, category/price/sale/stock filters, sorting and pagination",
+            "Product pages with gallery, colour and quantity selection, wishlist and related items",
+            "A persistent cart with coupon codes, sample checkout and an order-tracking page",
+            "Live header search, a 23-article style journal, legal and privacy pages",
+            "Full RTL layout with Vazirmatn, local assets and mobile-first polish",
+          ],
+        },
+        {
+          title: "Technical challenge",
+          body: "The hard part was faithfully reproducing a complex theme with its original CSS while moving it into React components — from a 3D showcase driven by card offsets to RTL horizontal scrolling and a localStorage cart without hydration mismatches. Next.js 16 searchParams constraints were handled with a matching architecture.",
+          bullets: [
+            "3D lookbook stage with dynamic transforms and auto-rotation",
+            "Cart and wishlist persisted in localStorage and synced across pages",
+            "Product images and article covers optimised for fast loading",
+            "Full SEO with dynamic metadata, sitemap, robots and product JSON-LD",
+          ],
+        },
+        {
+          title: "Result",
+          body: "The store is live on Vercel and every main route is statically generated or efficiently rendered. The full source is available on GitHub.",
+        },
+      ],
+    },
     "lumina-shop": {
       role: "UI design & front-end development",
       timeline: "Dec 2026 — personal project",

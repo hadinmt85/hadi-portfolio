@@ -119,6 +119,7 @@ const EMAIL = "namatihadi7@gmail.com";
 const PHONE = "0992 343 5142";
 
 const PROJECT_IMAGES = {
+  elora: { src: "/elora-gallery.webp", width: 1440, height: 8018 },
   artaCode: { src: "/arta-code.webp", width: 1440, height: 7814 },
   store: { src: "/store.webp", width: 1200, height: 1602 },
   lisens: { src: "/lisens.webp", width: 1200, height: 5643 },
@@ -187,7 +188,7 @@ export const site: Record<Lang, SiteContent> = {
       ],
       stats: [
         { value: "۳+", label: "سال تجربه" },
-        { value: "۸", label: "پروژهٔ متن‌باز" },
+        { value: "۹", label: "پروژهٔ متن‌باز" },
         { value: "۱۲", label: "تکنولوژی" },
         { value: "۹۰٪", label: "تمرکز روی فرانت‌اند" },
       ],
@@ -260,6 +261,20 @@ export const site: Record<Lang, SiteContent> = {
       caseLabel: "مطالعهٔ بیشتر",
       demoLabel: "دمو",
       items: [
+        {
+          title: "فروشگاه پوشاک ELORA GALLERY",
+          blurb:
+            "بازسازی کامل یک فروشگاه پوشاک زنانه با Next.js؛ صفحهٔ اصلی با هیرو، ویترین سه‌بعدی ۳۶۰ درجه و فیلتر ویترین، ۸۵ صفحهٔ محصول، جستجو و فیلتر زنده، مجلهٔ استایل، سبد خرید ماندگار با کد تخفیف، حساب کاربری و پیگیری سفارش — راست‌به‌چپ و با تصاویر و فونت محلی.",
+          tags: ["Next.js", "TypeScript", "E-commerce", "RTL"],
+          year: "۱۴۰۵",
+          period: "آذر ۱۴۰۵",
+          href: "https://github.com/hadinmt85/elora-gallery",
+          image: PROJECT_IMAGES.elora,
+          slug: "elora-gallery",
+          demo: "https://elora-gallery.vercel.app",
+          gradient: "linear-gradient(135deg, #2b0612 0%, #710c29 55%, #c98a9e 100%)",
+          accent: "#f3c6d3",
+        },
         {
           title: "وب‌سایت آرتا کد",
           blurb:
@@ -439,7 +454,7 @@ export const site: Record<Lang, SiteContent> = {
       ],
       stats: [
         { value: "3+", label: "Years of experience" },
-        { value: "8", label: "Open-source projects" },
+        { value: "9", label: "Open-source projects" },
         { value: "12", label: "Technologies" },
         { value: "90%", label: "Front-end focus" },
       ],
@@ -512,6 +527,20 @@ export const site: Record<Lang, SiteContent> = {
       caseLabel: "Read case study",
       demoLabel: "Demo",
       items: [
+        {
+          title: "ELORA GALLERY Fashion Store",
+          blurb:
+            "A complete women's fashion storefront rebuilt with Next.js: a landing page with a 360° lookbook stage and filterable showcase, 85 product pages, live search and filters, a style journal, a persistent cart with coupons, accounts and order tracking — RTL-first with fully local images and fonts.",
+          tags: ["Next.js", "TypeScript", "E-commerce", "RTL"],
+          year: "2026",
+          period: "Dec 2026",
+          href: "https://github.com/hadinmt85/elora-gallery",
+          image: PROJECT_IMAGES.elora,
+          slug: "elora-gallery",
+          demo: "https://elora-gallery.vercel.app",
+          gradient: "linear-gradient(135deg, #2b0612 0%, #710c29 55%, #c98a9e 100%)",
+          accent: "#f3c6d3",
+        },
         {
           title: "Arta Code Studio",
           blurb:
