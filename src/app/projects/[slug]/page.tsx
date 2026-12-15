@@ -25,12 +25,18 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
       type: "article",
       images: [
         {
-          url: "/og.png",
-          width: 1200,
-          height: 630,
+          url: project.image.src,
+          width: project.image.width,
+          height: project.image.height,
           alt: project.title,
         },
       ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${project.title} | هادی نعمتی`,
+      description: project.blurb,
+      images: [project.image.src],
     },
   };
 }
